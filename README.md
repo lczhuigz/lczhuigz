@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <strong>段辉园 · lczhuigz</strong><br>
+  <strong>lczhuigz</strong><br>
   计算机科学与技术在读 · 嵌入式与 FPGA 方向
 </p>
 
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://me.lczhuigz.cn/about/"><img alt="个人主页" src="https://img.shields.io/badge/个人主页-me.lczhuigz.cn/about-2563EB?style=flat-square&logo=astro&logoColor=white"></a>
+  <a href="https://me.lczhuigz.cn"><img alt="个人主页" src="https://img.shields.io/badge/个人主页-me.lczhuigz.cn-2563EB?style=flat-square&logo=astro&logoColor=white"></a>
   <a href="https://blog.lczhuigz.cn"><img alt="技术博客" src="https://img.shields.io/badge/技术博客-blog.lczhuigz.cn-0F766E?style=flat-square&logo=rss&logoColor=white"></a>
   <a href="mailto:lczhuigz@163.com"><img alt="邮箱" src="https://img.shields.io/badge/邮箱-lczhuigz@163.com-6A5ACD?style=flat-square"></a>
   <a href="https://github.com/lczhuigz"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-lczhuigz-181717?style=flat-square&logo=github"></a>
@@ -21,11 +21,11 @@
 
 ## 关于我
 
-我是 **段辉园**（[@lczhuigz](https://github.com/lczhuigz)），现在在 **湖北文理学院理工学院** 读计算机科学与技术（专升本），之前在 **湖北三峡职业技术大学** 学电子信息工程技术。
+我是 **lczhuigz**（[@lczhuigz](https://github.com/lczhuigz)），现在在 **湖北文理学院理工学院** 读计算机科学与技术（专升本），之前在 **湖北三峡职业技术大学** 学电子信息工程技术。
 
 我对硬件的底层世界一直很好奇，相信 **代码能赋予硬件灵魂**，也享受从比特流到物理交互的整个过程。现在主要深耕 **C/C++、STM32/ESP32、Verilog 和 FPGA**，同时把数据结构与算法、操作系统原理、计算机网络和 FPGA 时序这些基础补上。
 
-我习惯把过程写下来。外设驱动、RTOS、项目开发日志，还有环境配置与排错，都会记录在[博客](https://blog.lczhuigz.cn)。离开编辑器的时候，多半在骑车穿城、拿手机拍点东西。
+我习惯把过程写下来。外设驱动、项目开发日志，还有环境配置与排错，都会记录在[博客](https://blog.lczhuigz.cn)。离开编辑器的时候，多半在骑车穿城、拿手机拍点东西。
 
 ## 技术栈
 
